@@ -1,0 +1,22 @@
+{
+  "data": "demo",
+  "path": null,
+  "seeds": 10,
+  "grid_seeds": 10,
+  "temporal_seeds": 5,
+  "n_shap": 2000,
+  "vary_split": false,
+  "outdir": "results",
+  "year_min": 2009,
+  "year_max": 2015,
+  "max_per_year": 20000,
+  "skip_grid": false,
+  "n_rows": 6000,
+  "n_features": 7,
+  "real_time": false,
+  "versions": {
+    "shap": "0.54.1",
+    "xgboost": "3.4.1",
+    "lightgbm": "4.6.0"
+  }
+}

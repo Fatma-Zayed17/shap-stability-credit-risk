@@ -1,0 +1,10 @@
+Dataset: demo | rows=6000 | features=7 | default rate=0.095
+[RQ1] xgb: AUC=0.6742 | mean Spearman=0.983 (min 0.964) | top-3 Jaccard=1.000 | top-1 agreement=1.00 (1 distinct top-1 features)
+[RQ1] lgbm: AUC=0.6597 | mean Spearman=0.923 (min 0.821) | top-3 Jaccard=0.722 | top-1 agreement=1.00 (1 distinct top-1 features)
+[RQ2] xgb: Spearman(max|corr|, rank_std)=0.242 (p=0.602) | Spearman(max|corr|, CV)=0.946 (p=0.001) | n_features=7
+[RQ2] lgbm: Spearman(max|corr|, rank_std)=-0.185 (p=0.691) | Spearman(max|corr|, CV)=0.746 (p=0.054) | n_features=7
+[RQ3] xgb (pseudo): seed-only baseline=0.929 | between-period=0.087 | consecutive=-0.109 | min=-0.550
+[RQ3] lgbm (pseudo): seed-only baseline=0.965 | between-period=0.158 | consecutive=0.021 | min=-0.293
+[RQ4] Spearman(AUC, rank stability) across 12 configs = 0.856 (p=0.000)
+[RQ4] within lgbm: rho=0.986 (p=0.000)
+[RQ4] within xgb: rho=0.812 (p=0.050)
