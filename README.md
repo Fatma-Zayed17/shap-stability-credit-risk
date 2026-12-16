@@ -115,12 +115,17 @@ Numbers below are from the paper; the per-run `summary.txt` files in `results/` 
 
 The practical conclusion in the paper: report credit-model explanations with split-level and time-level uncertainty, not seed-level alone, and read them mainly through their top features.
 
+## Explainer video
+
+A 90-second music-only summary of the paper in Egyptian Arabic, with English on-screen text: [video/SHAP_stability_explainer.mp4](video/SHAP_stability_explainer.mp4).
+
 ## Repository layout
 
 ```
 attribution_stability.py   the experiment script, as run
 requirements.txt           dependencies
 paper/                     the paper (PDF)
+video/                     the 90-second explainer video
 results/                   seed-only and pseudo-time runs
 results_vs/                split-varied runs
 ```
