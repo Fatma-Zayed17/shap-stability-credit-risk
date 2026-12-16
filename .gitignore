@@ -1,0 +1,26 @@
+# Raw data files (download separately, see README)
+data/
+data/**/*.csv
+cs-training.csv
+cs-test.csv
+sampleEntry.csv
+accepted_2007_to_2018Q4.csv
+accepted_2007_to_2018Q4.csv.gz
+
+# Kaggle archives
+*.zip
+archive*.zip
+
+# Large or intermediate outputs
+results/**/*.log
+results/**/*.pkl
+results/**/*.joblib
+results/**/*.npy
+results/**/*.npz
+
+# Environment
+.env
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
