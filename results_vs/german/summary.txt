@@ -1,0 +1,10 @@
+Dataset: german | rows=1000 | features=20 | default rate=0.300
+[RQ1] xgb: AUC=0.7783 | mean Spearman=0.893 (min 0.716) | top-3 Jaccard=0.905 | top-1 agreement=1.00 (1 distinct top-1 features)
+[RQ1] lgbm: AUC=0.7708 | mean Spearman=0.908 (min 0.797) | top-3 Jaccard=0.905 | top-1 agreement=1.00 (1 distinct top-1 features)
+[RQ2] xgb: Spearman(max|corr|, rank_std)=0.199 (p=0.401) | Spearman(max|corr|, CV)=-0.053 (p=0.825) | n_features=20
+[RQ2] lgbm: Spearman(max|corr|, rank_std)=0.071 (p=0.767) | Spearman(max|corr|, CV)=-0.087 (p=0.717) | n_features=20
+[RQ3] xgb (pseudo): seed-only baseline=0.983 | between-period=0.741 | consecutive=0.754 | min=0.629
+[RQ3] lgbm (pseudo): seed-only baseline=0.979 | between-period=0.732 | consecutive=0.720 | min=0.654
+[RQ4] Spearman(AUC, rank stability) across 12 configs = -0.712 (p=0.009)
+[RQ4] within lgbm: rho=-0.824 (p=0.044)
+[RQ4] within xgb: rho=-0.600 (p=0.208)
