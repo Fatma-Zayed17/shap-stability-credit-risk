@@ -1,0 +1,22 @@
+{
+  "data": "lendingclub",
+  "path": "/content/lc/accepted_2007_to_2018q4.csv/accepted_2007_to_2018Q4.csv",
+  "seeds": 10,
+  "grid_seeds": 5,
+  "temporal_seeds": 5,
+  "n_shap": 2000,
+  "vary_split": false,
+  "outdir": "results",
+  "year_min": 2009,
+  "year_max": 2015,
+  "max_per_year": 20000,
+  "skip_grid": false,
+  "n_rows": 116252,
+  "n_features": 22,
+  "real_time": true,
+  "versions": {
+    "shap": "0.54.1",
+    "xgboost": "3.4.1",
+    "lightgbm": "4.6.0"
+  }
+}

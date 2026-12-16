@@ -1,0 +1,10 @@
+Dataset: lendingclub | rows=116252 | features=22 | default rate=0.166
+[RQ1] xgb: AUC=0.7090 | mean Spearman=0.993 (min 0.982) | top-3 Jaccard=1.000 | top-1 agreement=0.80 (2 distinct top-1 features)
+[RQ1] lgbm: AUC=0.7086 | mean Spearman=0.994 (min 0.984) | top-3 Jaccard=0.733 | top-1 agreement=1.00 (1 distinct top-1 features)
+[RQ2] xgb: Spearman(max|corr|, rank_std)=0.112 (p=0.619) | Spearman(max|corr|, CV)=0.639 (p=0.001) | n_features=22
+[RQ2] lgbm: Spearman(max|corr|, rank_std)=-0.078 (p=0.732) | Spearman(max|corr|, CV)=0.618 (p=0.002) | n_features=22
+[RQ3] xgb (real): seed-only baseline=0.983 | between-period=0.620 | consecutive=0.812 | min=0.186
+[RQ3] lgbm (real): seed-only baseline=0.981 | between-period=0.629 | consecutive=0.808 | min=0.235
+[RQ4] Spearman(AUC, rank stability) across 12 configs = 0.371 (p=0.236)
+[RQ4] within lgbm: rho=0.314 (p=0.544)
+[RQ4] within xgb: rho=0.600 (p=0.208)
