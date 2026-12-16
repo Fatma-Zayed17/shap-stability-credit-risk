@@ -117,7 +117,7 @@ The practical conclusion in the paper: report credit-model explanations with spl
 
 ## Explainer video
 
-A 90-second music-only summary of the paper in Egyptian Arabic, with English on-screen text: [video/SHAP_stability_explainer_720p.mp4](video/SHAP_stability_explainer_720p.mp4). This 720p copy plays in the browser; the full-resolution 1080p original is next to it at [video/SHAP_stability_explainer.mp4](video/SHAP_stability_explainer.mp4).
+A 90-second music-only summary of the paper in Egyptian Arabic, with English on-screen text. Two copies: [video/SHAP_stability_explainer_720p.mp4](video/SHAP_stability_explainer_720p.mp4), a 2.9 MB 720p version for quick viewing, and the full-resolution 1080p original next to it at [video/SHAP_stability_explainer.mp4](video/SHAP_stability_explainer.mp4).
 
 ## Repository layout
 
@@ -125,7 +125,7 @@ A 90-second music-only summary of the paper in Egyptian Arabic, with English on-
 attribution_stability.py   the experiment script, as run
 requirements.txt           dependencies
 paper/                     the paper (PDF)
-video/                     the 90-second explainer video (720p plays inline, 1080p original)
+video/                     the 90-second explainer video (720p copy and 1080p original)
 results/                   seed-only and pseudo-time runs
 results_vs/                split-varied runs
 ```
