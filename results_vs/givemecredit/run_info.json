@@ -1,0 +1,22 @@
+{
+  "data": "givemecredit",
+  "path": "/content/cs-training.csv",
+  "seeds": 10,
+  "grid_seeds": 5,
+  "temporal_seeds": 5,
+  "n_shap": 2000,
+  "vary_split": true,
+  "outdir": "results_vs",
+  "year_min": 2009,
+  "year_max": 2015,
+  "max_per_year": 20000,
+  "skip_grid": false,
+  "n_rows": 150000,
+  "n_features": 10,
+  "real_time": false,
+  "versions": {
+    "shap": "0.54.1",
+    "xgboost": "3.4.1",
+    "lightgbm": "4.6.0"
+  }
+}

@@ -1,0 +1,3 @@
+n_runs,mean_spearman,min_spearman,std_spearman,mean_topk_jaccard,top1_agreement,n_distinct_top1,model,mean_auc,std_auc,top1_modal_feature
+10,0.9814141414141413,0.9393939393939393,0.015246838193222785,1.0,1.0,1,xgb,0.8669414987036538,0.0013096098561825036,RevolvingUtilizationOfUnsecuredLines
+10,0.9808754208754206,0.9151515151515152,0.019543011067708598,1.0,1.0,1,lgbm,0.8667155960621171,0.0013602832557370833,RevolvingUtilizationOfUnsecuredLines

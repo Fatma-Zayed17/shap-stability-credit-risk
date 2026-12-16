@@ -1,0 +1,10 @@
+Dataset: givemecredit | rows=150000 | features=10 | default rate=0.067
+[RQ1] xgb: AUC=0.8669 | mean Spearman=0.981 (min 0.939) | top-3 Jaccard=1.000 | top-1 agreement=1.00 (1 distinct top-1 features)
+[RQ1] lgbm: AUC=0.8667 | mean Spearman=0.981 (min 0.915) | top-3 Jaccard=1.000 | top-1 agreement=1.00 (1 distinct top-1 features)
+[RQ2] xgb: Spearman(max|corr|, rank_std)=0.558 (p=0.094) | Spearman(max|corr|, CV)=0.257 (p=0.474) | n_features=10
+[RQ2] lgbm: Spearman(max|corr|, rank_std)=0.482 (p=0.158) | Spearman(max|corr|, CV)=0.257 (p=0.474) | n_features=10
+[RQ3] xgb (pseudo): seed-only baseline=0.982 | between-period=0.910 | consecutive=0.895 | min=0.835
+[RQ3] lgbm (pseudo): seed-only baseline=0.983 | between-period=0.920 | consecutive=0.913 | min=0.784
+[RQ4] Spearman(AUC, rank stability) across 12 configs = 0.319 (p=0.312)
+[RQ4] within lgbm: rho=0.232 (p=0.658)
+[RQ4] within xgb: rho=0.543 (p=0.266)
