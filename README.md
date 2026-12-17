@@ -117,7 +117,7 @@ The practical conclusion in the paper: report credit-model explanations with spl
 
 ## Explainer video
 
-A 90-second music-only summary of the paper in Egyptian Arabic, with English on-screen text. Two copies: [video/SHAP_stability_explainer_720p.mp4](video/SHAP_stability_explainer_720p.mp4), a 2.9 MB 720p version for quick viewing, and the full-resolution 1080p original next to it at [video/SHAP_stability_explainer.mp4](video/SHAP_stability_explainer.mp4).
+A 90-second music-only summary of the paper in Egyptian Arabic, with English on-screen text. Watch it directly at https://fatma-zayed17.github.io/shap-explainer-720p.mp4: it plays in the browser from the portfolio site, not inside GitHub. The same film also sits in the repo in two downloadable copies: [video/SHAP_stability_explainer_720p.mp4](video/SHAP_stability_explainer_720p.mp4), a 2.9 MB 720p version, and the full-resolution 1080p original at [video/SHAP_stability_explainer.mp4](video/SHAP_stability_explainer.mp4).
 
 ## Repository layout
 
